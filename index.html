@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hedda &amp; Yoni — Primal Experiences</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo">Hedda <span>&amp;</span> Yoni</a>
+
+      <button class="nav__hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#activities" class="nav__link">Activities</a></li>
+        <li><a href="#how-it-works" class="nav__link">How It Works</a></li>
+        <li><a href="#testimonials" class="nav__link">Testimonials</a></li>
+        <li><a href="#faq" class="nav__link">FAQ</a></li>
+        <li><a href="#booking" class="nav__link nav__link--cta">Book Now</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="hero">
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <p class="hero__eyebrow">Nordic Wellness &amp; Rugged Adventure</p>
+      <h1 class="hero__headline">Unleash<br/>the Wild</h1>
+      <p class="hero__sub">
+        Sweat. Freeze. Throw. Three primal experiences designed to strip away
+        the noise and reconnect you with something real.
+      </p>
+      <div class="hero__actions">
+        <a href="#booking" class="btn btn--primary btn--lg">Reserve Your Session</a>
+        <a href="#activities" class="btn btn--ghost btn--lg">Explore Activities</a>
+      </div>
+    </div>
+    <div class="hero__scroll-hint">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===================== ACTIVITIES ===================== -->
+  <section class="section activities" id="activities">
+    <div class="container">
+      <div class="section__header reveal">
+        <p class="section__eyebrow">What We Offer</p>
+        <h2 class="section__title">Three Ways to Feel Alive</h2>
+        <p class="section__sub">
+          Each experience is crafted to push a different edge — and all of them
+          leave you walking out feeling more yourself.
+        </p>
+      </div>
+
+      <div class="activities__grid">
+
+        <!-- Sauna -->
+        <article class="activity-card reveal" data-activity="sauna">
+          <div class="activity-card__icon-wrap">
+            <span class="activity-card__emoji">🔥</span>
+          </div>
+          <div class="activity-card__badge">Most Popular</div>
+          <h3 class="activity-card__name">Sauna</h3>
+          <p class="activity-card__desc">
+            Step into our wood-fired Finnish sauna and let the heat do its work.
+            Detoxify, loosen up, and share the ritual with people you love —
+            or simply sit with the silence.
+          </p>
+          <ul class="activity-card__meta">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              60 – 90 minutes
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+              From $35 / person
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              1 – 10 guests
+            </li>
+          </ul>
+          <button class="btn btn--primary activity-card__cta" data-activity="sauna">Book Sauna</button>
+        </article>
+
+        <!-- Ice Bath -->
+        <article class="activity-card activity-card--featured reveal" data-activity="ice-bath">
+          <div class="activity-card__icon-wrap">
+            <span class="activity-card__emoji">❄️</span>
+          </div>
+          <h3 class="activity-card__name">Ice Bath</h3>
+          <p class="activity-card__desc">
+            Plunge into ice-cold water and discover what you're made of. Cold
+            exposure boosts mental clarity, accelerates recovery, and rewires
+            your relationship with discomfort.
+          </p>
+          <ul class="activity-card__meta">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              30 – 60 minutes
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+              From $25 / person
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              1 – 8 guests
+            </li>
+          </ul>
+          <button class="btn btn--primary activity-card__cta" data-activity="ice-bath">Book Ice Bath</button>
+        </article>
+
+        <!-- Axe Throwing -->
+        <article class="activity-card reveal" data-activity="axe-throwing">
+          <div class="activity-card__icon-wrap">
+            <span class="activity-card__emoji">🪓</span>
+          </div>
+          <h3 class="activity-card__name">Axe Throwing</h3>
+          <p class="activity-card__desc">
+            Channel your inner Viking. Our guided axe-throwing sessions are
+            equal parts primal, hilarious, and deeply satisfying — perfect for
+            groups, team-building, or a date night with an edge.
+          </p>
+          <ul class="activity-card__meta">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              75 minutes
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+              From $40 / person
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              2 – 10 guests
+            </li>
+          </ul>
+          <button class="btn btn--primary activity-card__cta" data-activity="axe-throwing">Book Axe Throwing</button>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== HOW IT WORKS ===================== -->
+  <section class="section how-it-works" id="how-it-works">
+    <div class="container">
+      <div class="section__header reveal">
+        <p class="section__eyebrow">Simple Process</p>
+        <h2 class="section__title">Three Steps to the Wild</h2>
+      </div>
+
+      <div class="steps">
+        <div class="step reveal">
+          <div class="step__number">01</div>
+          <div class="step__icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="6" y="10" width="36" height="28" rx="3"/>
+              <path d="M16 10V6M32 10V6M6 20h36"/>
+            </svg>
+          </div>
+          <h3 class="step__title">Choose Your Activity</h3>
+          <p class="step__desc">Browse our three experiences and pick the one that calls to you — or mix and match for the full ritual.</p>
+        </div>
+
+        <div class="step__connector reveal">
+          <svg viewBox="0 0 60 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="0" y1="12" x2="50" y2="12"/>
+            <polyline points="44 6 50 12 44 18"/>
+          </svg>
+        </div>
+
+        <div class="step reveal">
+          <div class="step__number">02</div>
+          <div class="step__icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="24" cy="24" r="18"/>
+              <polyline points="24 14 24 24 30 30"/>
+            </svg>
+          </div>
+          <h3 class="step__title">Pick Your Time</h3>
+          <p class="step__desc">Select a date and choose from morning, afternoon, or evening slots — whatever fits your schedule.</p>
+        </div>
+
+        <div class="step__connector reveal">
+          <svg viewBox="0 0 60 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="0" y1="12" x2="50" y2="12"/>
+            <polyline points="44 6 50 12 44 18"/>
+          </svg>
+        </div>
+
+        <div class="step reveal">
+          <div class="step__number">03</div>
+          <div class="step__icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M24 6l4 8 9 1.3-6.5 6.4 1.5 9L24 26.5 16 30.7l1.5-9L11 15.3l9-1.3z"/>
+            </svg>
+          </div>
+          <h3 class="step__title">Show Up &amp; Enjoy</h3>
+          <p class="step__desc">We handle the rest. Just arrive ready to be present — we'll take care of every detail of your experience.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== BOOKING FORM ===================== -->
+  <section class="section booking" id="booking">
+    <div class="container">
+      <div class="section__header reveal">
+        <p class="section__eyebrow">Reserve Your Spot</p>
+        <h2 class="section__title">Make a Booking</h2>
+        <p class="section__sub">Secure your experience in just a few steps.</p>
+      </div>
+
+      <div class="booking__wrap reveal">
+
+        <!-- Progress Bar -->
+        <div class="progress-bar" id="progressBar" role="progressbar" aria-valuemin="1" aria-valuemax="4" aria-valuenow="1">
+          <div class="progress-bar__track">
+            <div class="progress-bar__fill" id="progressFill"></div>
+          </div>
+          <div class="progress-bar__steps">
+            <div class="progress-step active" data-step="1">
+              <div class="progress-step__dot"></div>
+              <span>Activity</span>
+            </div>
+            <div class="progress-step" data-step="2">
+              <div class="progress-step__dot"></div>
+              <span>Date &amp; Time</span>
+            </div>
+            <div class="progress-step" data-step="3">
+              <div class="progress-step__dot"></div>
+              <span>Your Details</span>
+            </div>
+            <div class="progress-step" data-step="4">
+              <div class="progress-step__dot"></div>
+              <span>Confirm</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="booking__form" id="bookingForm" novalidate>
+
+          <!-- STEP 1: Activity -->
+          <div class="form-step active" id="step1">
+            <h3 class="form-step__title">Which experience calls to you?</h3>
+            <div class="activity-select">
+              <label class="activity-option">
+                <input type="radio" name="activity" value="sauna" />
+                <div class="activity-option__card">
+                  <span class="activity-option__emoji">🔥</span>
+                  <span class="activity-option__name">Sauna</span>
+                  <span class="activity-option__price">From $35/person</span>
+                </div>
+              </label>
+              <label class="activity-option">
+                <input type="radio" name="activity" value="ice-bath" />
+                <div class="activity-option__card">
+                  <span class="activity-option__emoji">❄️</span>
+                  <span class="activity-option__name">Ice Bath</span>
+                  <span class="activity-option__price">From $25/person</span>
+                </div>
+              </label>
+              <label class="activity-option">
+                <input type="radio" name="activity" value="axe-throwing" />
+                <div class="activity-option__card">
+                  <span class="activity-option__emoji">🪓</span>
+                  <span class="activity-option__name">Axe Throwing</span>
+                  <span class="activity-option__price">From $40/person</span>
+                </div>
+              </label>
+            </div>
+            <p class="form-error" id="error-activity"></p>
+            <div class="form-step__nav">
+              <span></span>
+              <button type="button" class="btn btn--primary" id="next1">Next Step</button>
+            </div>
+          </div>
+
+          <!-- STEP 2: Date & Time -->
+          <div class="form-step" id="step2">
+            <h3 class="form-step__title">When would you like to come?</h3>
+            <div class="form-group">
+              <label class="form-label" for="bookingDate">Select a date</label>
+              <input type="date" class="form-control" id="bookingDate" name="date" />
+              <p class="form-error" id="error-date"></p>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Choose a time slot</label>
+              <div class="time-slots">
+                <button type="button" class="time-slot" data-time="morning">
+                  <span class="time-slot__label">Morning</span>
+                  <span class="time-slot__time">09:00 – 11:00</span>
+                </button>
+                <button type="button" class="time-slot" data-time="afternoon">
+                  <span class="time-slot__label">Afternoon</span>
+                  <span class="time-slot__time">13:00 – 15:00</span>
+                </button>
+                <button type="button" class="time-slot" data-time="evening">
+                  <span class="time-slot__label">Evening</span>
+                  <span class="time-slot__time">18:00 – 20:00</span>
+                </button>
+              </div>
+              <p class="form-error" id="error-time"></p>
+            </div>
+            <div class="form-step__nav">
+              <button type="button" class="btn btn--ghost" id="back2">Back</button>
+              <button type="button" class="btn btn--primary" id="next2">Next Step</button>
+            </div>
+          </div>
+
+          <!-- STEP 3: Personal Details -->
+          <div class="form-step" id="step3">
+            <h3 class="form-step__title">Tell us about yourself</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="firstName">First name</label>
+                <input type="text" class="form-control" id="firstName" name="firstName" placeholder="Hedda" />
+                <p class="form-error" id="error-firstName"></p>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="lastName">Last name</label>
+                <input type="text" class="form-control" id="lastName" name="lastName" placeholder="Svensson" />
+                <p class="form-error" id="error-lastName"></p>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="email">Email address</label>
+              <input type="email" class="form-control" id="email" name="email" placeholder="you@example.com" />
+              <p class="form-error" id="error-email"></p>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="phone">Phone number</label>
+              <input type="tel" class="form-control" id="phone" name="phone" placeholder="+31 6 12 34 56 78" />
+              <p class="form-error" id="error-phone"></p>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="guests">Number of guests</label>
+              <select class="form-control" id="guests" name="guests">
+                <option value="">Select guests</option>
+                <option value="1">1 guest</option>
+                <option value="2">2 guests</option>
+                <option value="3">3 guests</option>
+                <option value="4">4 guests</option>
+                <option value="5">5 guests</option>
+                <option value="6">6 guests</option>
+                <option value="7">7 guests</option>
+                <option value="8">8 guests</option>
+                <option value="9">9 guests</option>
+                <option value="10">10 guests</option>
+              </select>
+              <p class="form-error" id="error-guests"></p>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="requests">Special requests <span class="form-label--optional">(optional)</span></label>
+              <textarea class="form-control" id="requests" name="requests" rows="3" placeholder="Allergies, accessibility needs, celebrating something special..."></textarea>
+            </div>
+            <div class="form-step__nav">
+              <button type="button" class="btn btn--ghost" id="back3">Back</button>
+              <button type="button" class="btn btn--primary" id="next3">Review Booking</button>
+            </div>
+          </div>
+
+          <!-- STEP 4: Confirmation -->
+          <div class="form-step" id="step4">
+            <div class="confirmation" id="confirmationScreen">
+              <h3 class="form-step__title">Review your booking</h3>
+              <div class="summary-card">
+                <div class="summary-row">
+                  <span class="summary-label">Activity</span>
+                  <span class="summary-value" id="sum-activity"></span>
+                </div>
+                <div class="summary-row">
+                  <span class="summary-label">Date</span>
+                  <span class="summary-value" id="sum-date"></span>
+                </div>
+                <div class="summary-row">
+                  <span class="summary-label">Time Slot</span>
+                  <span class="summary-value" id="sum-time"></span>
+                </div>
+                <div class="summary-row">
+                  <span class="summary-label">Name</span>
+                  <span class="summary-value" id="sum-name"></span>
+                </div>
+                <div class="summary-row">
+                  <span class="summary-label">Email</span>
+                  <span class="summary-value" id="sum-email"></span>
+                </div>
+                <div class="summary-row">
+                  <span class="summary-label">Phone</span>
+                  <span class="summary-value" id="sum-phone"></span>
+                </div>
+                <div class="summary-row">
+                  <span class="summary-label">Guests</span>
+                  <span class="summary-value" id="sum-guests"></span>
+                </div>
+                <div class="summary-row" id="sum-requests-row">
+                  <span class="summary-label">Requests</span>
+                  <span class="summary-value" id="sum-requests"></span>
+                </div>
+              </div>
+              <div class="form-step__nav">
+                <button type="button" class="btn btn--ghost" id="back4">Back</button>
+                <button type="submit" class="btn btn--primary btn--lg" id="submitBtn">Confirm Booking</button>
+              </div>
+            </div>
+
+            <!-- Success Screen -->
+            <div class="success-screen" id="successScreen" hidden>
+              <div class="success-screen__icon">✓</div>
+              <h3 class="success-screen__title">You're booked!</h3>
+              <p class="success-screen__text">
+                We've received your reservation and sent a confirmation to
+                <strong id="success-email"></strong>.<br/>
+                See you soon — it's going to be wild.
+              </p>
+              <button type="button" class="btn btn--primary" id="bookAgainBtn">Book Another Experience</button>
+            </div>
+          </div>
+
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TESTIMONIALS ===================== -->
+  <section class="section testimonials" id="testimonials">
+    <div class="container">
+      <div class="section__header reveal">
+        <p class="section__eyebrow">What People Say</p>
+        <h2 class="section__title">Stories from the Wild</h2>
+      </div>
+
+      <div class="testimonials__grid">
+
+        <article class="testimonial-card reveal">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <blockquote class="testimonial-card__quote">
+            "The sauna session with Hedda &amp; Yoni was unlike anything I've
+            experienced. The space is stunning, the heat is perfect, and the
+            energy they bring is genuinely special. I floated out of there."
+          </blockquote>
+          <footer class="testimonial-card__footer">
+            <div class="testimonial-card__avatar">LM</div>
+            <div>
+              <cite class="testimonial-card__name">Lena M.</cite>
+              <span class="testimonial-card__role">Yoga instructor, Amsterdam</span>
+            </div>
+          </footer>
+        </article>
+
+        <article class="testimonial-card reveal">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <blockquote class="testimonial-card__quote">
+            "I was terrified of the ice bath. Yoni guided me through every
+            second of it — the breathwork, the mindset, everything. I stayed
+            in for 4 minutes and cried happy tears afterwards. Worth every cent."
+          </blockquote>
+          <footer class="testimonial-card__footer">
+            <div class="testimonial-card__avatar">TK</div>
+            <div>
+              <cite class="testimonial-card__name">Tobias K.</cite>
+              <span class="testimonial-card__role">Software engineer, Berlin</span>
+            </div>
+          </footer>
+        </article>
+
+        <article class="testimonial-card reveal">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <blockquote class="testimonial-card__quote">
+            "Booked axe throwing for my partner's birthday. Our group of six
+            had the absolute best time — we were laughing non-stop. By the
+            end everyone was hitting bullseyes. 100% coming back for the sauna."
+          </blockquote>
+          <footer class="testimonial-card__footer">
+            <div class="testimonial-card__avatar">SR</div>
+            <div>
+              <cite class="testimonial-card__name">Sofia R.</cite>
+              <span class="testimonial-card__role">Event planner, Utrecht</span>
+            </div>
+          </footer>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FAQ ===================== -->
+  <section class="section faq" id="faq">
+    <div class="container container--narrow">
+      <div class="section__header reveal">
+        <p class="section__eyebrow">Questions</p>
+        <h2 class="section__title">Things People Wonder</h2>
+      </div>
+
+      <div class="accordion reveal">
+
+        <div class="accordion__item">
+          <button class="accordion__trigger" aria-expanded="false">
+            <span>Do I need any prior experience?</span>
+            <svg class="accordion__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </button>
+          <div class="accordion__body">
+            <p>
+              Not at all. Every session — whether it's the sauna, ice bath, or
+              axe throwing — starts with a proper introduction from Hedda or
+              Yoni. We make sure everyone is safe, comfortable, and actually
+              enjoying themselves before things get started. Absolute beginners
+              are more than welcome.
+            </p>
+          </div>
+        </div>
+
+        <div class="accordion__item">
+          <button class="accordion__trigger" aria-expanded="false">
+            <span>What should I bring or wear?</span>
+            <svg class="accordion__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </button>
+          <div class="accordion__body">
+            <p>
+              For the sauna and ice bath, bring a swimsuit, a towel, and
+              flip-flops. We provide robes and a warm drink afterwards. For
+              axe throwing, wear closed-toe shoes and comfortable clothing
+              you can move freely in. We take care of all the equipment.
+            </p>
+          </div>
+        </div>
+
+        <div class="accordion__item">
+          <button class="accordion__trigger" aria-expanded="false">
+            <span>Can I combine activities in one visit?</span>
+            <svg class="accordion__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </button>
+          <div class="accordion__body">
+            <p>
+              Yes! Our most popular combo is the classic Nordic contrast:
+              Sauna + Ice Bath back-to-back. You can also finish with axe
+              throwing for the full Hedda &amp; Yoni experience. Reach out to us
+              directly to arrange a custom multi-activity session and we'll
+              put together a package price.
+            </p>
+          </div>
+        </div>
+
+        <div class="accordion__item">
+          <button class="accordion__trigger" aria-expanded="false">
+            <span>What is your cancellation policy?</span>
+            <svg class="accordion__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </button>
+          <div class="accordion__body">
+            <p>
+              We offer a full refund if you cancel at least 48 hours before
+              your session. Cancellations within 48 hours can be rescheduled
+              once at no cost. No-shows are non-refundable. Life happens —
+              just drop us a message as early as possible and we'll always
+              try to find a solution.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer__grid">
+
+        <div class="footer__brand">
+          <a href="#hero" class="footer__logo">Hedda <span>&amp;</span> Yoni</a>
+          <p class="footer__tagline">Primal experiences for the curious and the brave.</p>
+          <div class="footer__socials">
+            <!-- Instagram -->
+            <a href="#" class="footer__social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <circle cx="12" cy="12" r="4"/>
+                <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" stroke="none"/>
+              </svg>
+            </a>
+            <!-- Facebook -->
+            <a href="#" class="footer__social-link" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+              </svg>
+            </a>
+            <!-- TikTok -->
+            <a href="#" class="footer__social-link" aria-label="TikTok">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/>
+              </svg>
+            </a>
+            <!-- Email -->
+            <a href="mailto:hello@heddayoni.com" class="footer__social-link" aria-label="Email us">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                <polyline points="22,6 12,13 2,6"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__heading">Experiences</h4>
+          <ul class="footer__list">
+            <li><a href="#activities" class="footer__link">Sauna</a></li>
+            <li><a href="#activities" class="footer__link">Ice Bath</a></li>
+            <li><a href="#activities" class="footer__link">Axe Throwing</a></li>
+            <li><a href="#booking" class="footer__link">Make a Booking</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__heading">Info</h4>
+          <ul class="footer__list">
+            <li><a href="#how-it-works" class="footer__link">How It Works</a></li>
+            <li><a href="#faq" class="footer__link">FAQ</a></li>
+            <li><a href="#" class="footer__link">Privacy Policy</a></li>
+            <li><a href="#" class="footer__link">Terms &amp; Conditions</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__heading">Find Us</h4>
+          <address class="footer__address">
+            <p>Bosweg 12</p>
+            <p>1234 AB Amstelveen</p>
+            <p>The Netherlands</p>
+            <a href="mailto:hello@heddayoni.com" class="footer__link footer__link--email">hello@heddayoni.com</a>
+            <a href="tel:+31612345678" class="footer__link">+31 6 12 34 56 78</a>
+          </address>
+        </div>
+
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; <span id="year"></span> Hedda &amp; Yoni. All rights reserved.</p>
+        <p class="footer__bottom-right">Made with care in the Netherlands.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
